@@ -63,6 +63,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo pasaste de freelance a tener empresa?](negocio/de-freelance-a-empresa.md)
 - [¿Cómo vendes software si eres técnico?](negocio/como-vendes.md)
 - [¿Cómo entregas tan rápido?](negocio/codigo-reutilizable.md)
+- [¿Qué es lo que más te piden las empresas?](negocio/que-te-piden.md)
 
 ## Haz tu pregunta
 
