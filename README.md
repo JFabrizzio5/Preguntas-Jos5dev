@@ -85,6 +85,7 @@ Instrucciones para [Claude Code](https://claude.com/claude-code) y otros asisten
 | [`pedir-aumento`](skills/pedir-aumento/SKILL.md) | Pedir un aumento |
 | [`validar-idea-saas`](skills/validar-idea-saas/SKILL.md) | Validar una idea de SaaS |
 | [`titularse-por-experiencia`](skills/titularse-por-experiencia/SKILL.md) | Titularse por experiencia en México |
+| [`animacion-3d-web`](skills/animacion-3d-web/SKILL.md) | Animación 3D con código |
 
 Para usar una, copia su carpeta a `~/.claude/skills/`. En otro asistente, pega el contenido de `SKILL.md` al inicio de la conversación.
 
