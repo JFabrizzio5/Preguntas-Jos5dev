@@ -41,6 +41,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo filtraste 3,000 solicitudes?](contratar/3000-solicitudes.md)
 - [¿Contratas gente sin título?](contratar/titulo-o-experiencia.md)
 - [Mi proyecto va tarde. ¿Contrato más gente?](contratar/mas-gente.md)
+- [¿De verdad los juniors saben menos cada año?](contratar/juniors-peores.md)
 
 ## Haz tu pregunta
 
