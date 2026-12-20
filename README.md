@@ -56,6 +56,10 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo haces las animaciones 3D? ¿Es Blender?](ingenieria/como-hago-los-3d.md)
 - [¿Qué hizo que tus animaciones 3D mejoraran tanto?](ingenieria/por-que-se-ve-real.md)
 
+## Negocio y clientes
+
+- [¿Qué me tiene que entregar una consultora?](negocio/que-me-deben-entregar.md)
+
 ## Haz tu pregunta
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
