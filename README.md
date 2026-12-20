@@ -19,6 +19,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 ## Cómo empecé
 
 - [¿A qué edad empezaste a programar?](empezar/a-que-edad.md)
+- [¿Qué te dejó la robótica?](empezar/robotica.md)
 
 ## Haz tu pregunta
 
