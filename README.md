@@ -31,6 +31,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Qué es lo que un junior casi nunca sabe?](trabajo/que-no-saben.md)
 - [¿Qué preguntas en una entrevista?](trabajo/en-la-entrevista.md)
 - [¿Cómo pido un aumento?](trabajo/pedir-aumento.md)
+- [¿Qué aprendo si quiero ganar más?](trabajo/que-aprender-para-ganar.md)
 
 ## Haz tu pregunta
 
