@@ -32,6 +32,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 22. [¿Usas IA en tu trabajo?](entrevista/ia-en-el-trabajo.md)
 23. [¿Dónde puedo ver tu código?](entrevista/codigo-para-ver.md)
 24. [¿Cómo compruebo tu experiencia?](entrevista/comprobar-experiencia.md)
+25. [¿Te contrato a ti o a CometaX?](entrevista/tu-o-cometax.md)
 
 ## Mi historia: cómo me titulé a los 19
 
