@@ -12,6 +12,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 2. [¿Por qué debería contratarte?](entrevista/por-que-contratarte.md)
 3. [¿En qué puesto rindes más?](entrevista/que-puesto.md)
 4. [¿Cuál es el proyecto más importante que has dirigido?](entrevista/proyecto-mas-importante.md)
+5. [Cuéntame de un problema técnico muy difícil](entrevista/reto-tecnico.md)
 
 ## Mi historia: cómo me titulé a los 19
 
@@ -49,7 +50,6 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 - [¿Cuándo uso caché?](ingenieria/cache.md)
 - [¿Reescribo mi sistema desde cero?](ingenieria/reescribir.md)
 - [¿Por qué hiciste tu propio framework?](ingenieria/jfastframework.md)
-- [¿Cuál ha sido tu proyecto más difícil?](ingenieria/proyecto-mas-dificil.md)
 - [¿Cómo haces las animaciones 3D? ¿Es Blender?](ingenieria/como-hago-los-3d.md)
 - [¿Qué hizo que tus animaciones 3D mejoraran tanto?](ingenieria/por-que-se-ve-real.md)
 
