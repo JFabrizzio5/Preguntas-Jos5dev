@@ -60,6 +60,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 
 - [¿Qué me tiene que entregar una consultora?](negocio/que-me-deben-entregar.md)
 - [¿Cómo encuentro una idea de SaaS que venda?](negocio/saas-que-vende.md)
+- [¿Cómo pasaste de freelance a tener empresa?](negocio/de-freelance-a-empresa.md)
 
 ## Haz tu pregunta
 
