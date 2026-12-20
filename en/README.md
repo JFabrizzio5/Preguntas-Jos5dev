@@ -7,5 +7,6 @@ Mexico City. [Léelo en español](../README.md).
 2. [Why should I hire you?](por-que-contratarte.md)
 3. [What role do you perform best in?](que-puesto.md)
 4. [What is the most important project you have led?](proyecto-mas-importante.md)
+5. [Tell me about a very hard technical problem](reto-tecnico.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
