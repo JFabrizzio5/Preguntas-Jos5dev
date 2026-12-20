@@ -52,6 +52,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Qué arquitecturas debería conocer?](ingenieria/arquitecturas.md)
 - [¿Cuándo uso caché?](ingenieria/cache.md)
 - [¿Reescribo mi sistema desde cero?](ingenieria/reescribir.md)
+- [¿Por qué hiciste tu propio framework?](ingenieria/jfastframework.md)
 
 ## Haz tu pregunta
 
