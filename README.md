@@ -18,6 +18,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 8. [¿Has integrado sistemas que no se hablan?](entrevista/integraciones.md)
 9. [¿Cómo aseguras la calidad de lo que entregas?](entrevista/calidad.md)
 10. [¿Qué haces cuando algo se cae en producción?](entrevista/produccion.md)
+11. [¿Cómo manejas la seguridad?](entrevista/seguridad.md)
 
 ## Mi historia: cómo me titulé a los 19
 
