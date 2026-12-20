@@ -24,6 +24,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cuánto cobrabas al principio?](empezar/cuanto-cobrabas.md)
 - [¿Con qué lenguaje empezaste en serio?](empezar/por-que-php.md)
 - [Si empezaras hoy desde cero, ¿qué harías?](empezar/si-empezara-hoy.md)
+- [¿Necesito matemáticas para programar?](empezar/matematicas.md)
 
 ## Haz tu pregunta
 
