@@ -54,6 +54,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Reescribo mi sistema desde cero?](ingenieria/reescribir.md)
 - [¿Por qué hiciste tu propio framework?](ingenieria/jfastframework.md)
 - [¿Cómo haces las animaciones 3D? ¿Es Blender?](ingenieria/como-hago-los-3d.md)
+- [¿Qué hizo que tus animaciones 3D mejoraran tanto?](ingenieria/por-que-se-ve-real.md)
 
 ## Haz tu pregunta
 
