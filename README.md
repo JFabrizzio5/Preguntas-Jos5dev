@@ -6,6 +6,8 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 **Página web:** [jfabrizzio5.github.io/Preguntas-Jos5dev](https://jfabrizzio5.github.io/Preguntas-Jos5dev/) · **Contacto:** [cometax@cometax.click](mailto:cometax@cometax.click) ·
 [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
 
+**English:** [read the interview in English](en/README.md)
+
 ## La entrevista
 
 1. [Háblame de ti](entrevista/hablame-de-ti.md)
