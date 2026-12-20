@@ -25,6 +25,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 15. [¿Cómo empiezas un proyecto nuevo?](entrevista/como-empiezas.md)
 16. [¿Qué tecnologías dominas?](entrevista/tecnologias.md)
 17. [¿Qué haces si no conoces la tecnología que usamos?](entrevista/tecnologia-nueva.md)
+18. [¿No eres muy joven para liderar?](entrevista/eres-muy-joven.md)
 
 ## Mi historia: cómo me titulé a los 19
 
