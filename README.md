@@ -40,6 +40,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 ## Conóceme
 
 - [¿Eres un genio?](conoceme/eres-un-genio.md)
+- [¿Qué le dirías a tu yo de 15 años?](conoceme/que-le-dirias-a-tu-yo.md)
 
 ## Conóceme: cómo empecé
 
