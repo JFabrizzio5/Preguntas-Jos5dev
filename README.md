@@ -65,6 +65,10 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo entregas tan rápido?](negocio/codigo-reutilizable.md)
 - [¿Qué es lo que más te piden las empresas?](negocio/que-te-piden.md)
 
+## Inteligencia artificial
+
+- [¿La IA nos va a reemplazar?](ia/nos-va-a-reemplazar.md)
+
 ## Haz tu pregunta
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
