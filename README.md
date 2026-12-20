@@ -14,6 +14,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 4. [¿Cuál es el proyecto más importante que has dirigido?](entrevista/proyecto-mas-importante.md)
 5. [Cuéntame de un problema técnico muy difícil](entrevista/reto-tecnico.md)
 6. [Dame un ejemplo de una mejora de rendimiento](entrevista/mejora-de-rendimiento.md)
+7. [Explícame una decisión de arquitectura que hayas tomado](entrevista/decision-de-arquitectura.md)
 
 ## Mi historia: cómo me titulé a los 19
 
