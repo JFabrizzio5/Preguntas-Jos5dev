@@ -23,6 +23,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo conseguiste tus primeros clientes?](empezar/primeros-clientes.md)
 - [¿Cuánto cobrabas al principio?](empezar/cuanto-cobrabas.md)
 - [¿Con qué lenguaje empezaste en serio?](empezar/por-que-php.md)
+- [Si empezaras hoy desde cero, ¿qué harías?](empezar/si-empezara-hoy.md)
 
 ## Haz tu pregunta
 
