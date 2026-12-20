@@ -28,5 +28,6 @@ Mexico City. [Léelo en español](../README.md).
 23. [Where can I see your code?](codigo-para-ver.md)
 24. [How can I verify your experience?](comprobar-experiencia.md)
 25. [Do I hire you or CometaX?](tu-o-cometax.md)
+26. [How do I contact you?](como-contactarte.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
