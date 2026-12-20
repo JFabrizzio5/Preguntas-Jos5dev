@@ -1,0 +1,51 @@
+# Preguntas a Jos5dev
+
+> Joseph Fabrizzio Hernández (Jos5dev), líder técnico y cofundador de CometaX, contesta cómo se tituló a los 19, cómo conseguir trabajo de programador, contratar y vender software.
+
+Autor: Joseph Fabrizzio Hernández González (Jos5dev). Sitio: https://www.jos5dev.com. Empresa: https://cometax.click
+
+- [¿Cómo te titulaste a los 19?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#a-los-19): Por experiencia profesional, con un examen del Ceneval y un trabajo que defendí frente a sinodales.
+- [¿No te dio miedo dejar la universidad?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#dejar-la-universidad): Sí. Ya no podía pedir baja temporal, así que reprobar el semestre era parte del trato.
+- [¿Qué tan difícil es el examen?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#el-examen): Salí fundido. Lo que casi me tumba fue una sección completa de normas ISO.
+- [¿Cómo fue ser el más joven del salón?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#el-mas-joven): Todos parecían tener más de 40. Me sentí raro y hasta me dejé crecer la barba para defender mi trabajo.
+- [¿Cómo me preparo si quiero hacer lo mismo?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#como-prepararse): Baja la guía oficial, haz una lista honesta de lo que no sabes y junta pruebas de tu experiencia antes de pagar nada.
+- [¿De algo sirve el título si ya trabajas?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#sirve-el-titulo): Para programar casi nunca me lo han pedido. Para otras puertas, sí conviene tenerlo.
+- [¿Recomiendas salirse de la universidad?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#recomiendas-dejarla): No como regla. Recomiendo no quedarte sentado esperando a tener la edad.
+- [¿A qué edad empezaste a programar?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#a-que-edad): A los 10, por Minecraft.
+- [¿Qué te dejó la robótica?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#robotica): Que el código puede mover algo que pesa.
+- [¿Cómo conseguiste tus primeros clientes?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#primeros-clientes): En la pandemia, por Facebook y Workana. Nadie sabía mi edad.
+- [¿Cuánto cobrabas al principio?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#cuanto-cobrabas): Hubo páginas completas por 100 o 200 pesos. No sabía cuánto valía mi trabajo.
+- [¿Con qué lenguaje empezaste en serio?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#por-que-php): Con PHP, porque era la forma más fácil de conectar una página con una base de datos.
+- [Si empezaras hoy desde cero, ¿qué harías?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#si-empezara-hoy): Cinco cosas, y la primera es no depender por completo de la IA.
+- [¿Necesito matemáticas para programar?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#matematicas): Para empezar, no. Para llegar lejos, sí, sobre todo las discretas.
+- [¿Qué es lo que un junior casi nunca sabe?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#que-no-saben): Docker, qué es un framework, para qué lo contrataron y cómo avanzar sin la IA.
+- [¿Qué preguntas en una entrevista?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#en-la-entrevista): Pido que me expliquen algo que hicieron y luego cambio una condición.
+- [¿Cómo pido un aumento?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#pedir-aumento): Vendiendo: qué cambió gracias a ti, cuánto vale y qué sigue.
+- [¿Qué aprendo si quiero ganar más?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#que-aprender-para-ganar): Linux, servidores y nube. Muchos programan; pocos saben dónde vive lo que programaron.
+- [¿Qué cursos gratis valen la pena?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#cursos-gratis): Google Skills y las microcredenciales de AWS. Los uso con mi equipo.
+- [¿Has tenido síndrome del impostor?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#sindrome-del-impostor): Sí, hasta para grabar videos. Se quita después de hacerlo, no antes.
+- [¿Go o Rust?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#go-o-rust): Para empezar, Go. Rust cuando un error de memoria te puede costar caro.
+- [¿Cómo filtraste 3,000 solicitudes?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#3000-solicitudes): Puntaje con IA, revisión humana, un video corto y un proyecto muy chico.
+- [¿Contratas gente sin título?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#titulo-o-experiencia): Sí. Saber mucho no es lo mismo que resolver problemas.
+- [Mi proyecto va tarde. ¿Contrato más gente?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#mas-gente): Casi nunca. Diez hornos no hornean más rápido el mismo pastel.
+- [¿De verdad los juniors saben menos cada año?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#juniors-peores): Eso he visto en mis entrevistas. No creo que sean menos capaces: se saltan la parte que duele.
+- [¿Qué es el «bus factor» y por qué me importa?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#bus-factor): Cuántas personas tienen que faltar para que tu proyecto se detenga. Si es una, estás en riesgo.
+- [¿Cuál ha sido tu proyecto más difícil?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#proyecto-mas-dificil): Rescatar el sistema de pólizas de un negocio de seguros. Quien lo hizo había fallecido.
+- [¿Cuál es la pregunta que más haces?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#que-pasa-si-falla): «¿Y qué pasa si falla?»
+- [¿Cómo diseñas un sistema?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#ley-de-murphy): Como una nave: cada parte supone que la de junto va a fallar.
+- [¿Qué arquitecturas debería conocer?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#arquitecturas): Multiempresa y basada en eventos. Con esas dos entiendes casi todo lo que usas a diario.
+- [¿Cuándo uso caché?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#cache): Cuando lees lo mismo muchas veces y casi nunca cambia.
+- [¿Reescribo mi sistema desde cero?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#reescribir): Casi nunca. Primero averigua qué parte duele.
+- [¿Por qué hiciste tu propio framework?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#jfastframework): Porque cada cliente empezaba con las mismas dos semanas de trabajo.
+- [¿Cómo haces las animaciones 3D? ¿Es Blender?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#como-hago-los-3d): No. Es código en el navegador: SVG para lo ligero y three.js para lo que parece grabado en estudio.
+- [¿Qué hizo que tus animaciones 3D mejoraran tanto?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#por-que-se-ve-real): La luz. Cada cuadro es el promedio de decenas de fotos con la luz movida un poquito.
+- [¿Qué me tiene que entregar una consultora?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#que-me-deben-entregar): Código, accesos, respaldos y documentos. Si no te los dan, no es tuyo.
+- [¿Cómo encuentro una idea de SaaS que venda?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#saas-que-vende): Busca problemas de empresas, no ideas de aplicaciones.
+- [¿Cómo pasaste de freelance a tener empresa?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#de-freelance-a-empresa): Cuando dejé de vender horas y empecé a repetir procesos.
+- [¿Cómo vendes software si eres técnico?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#como-vendes): Primero diagnostico y luego enseño cómo se vería. Casi nadie compra por la calidad del código.
+- [¿Cómo entregas tan rápido?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#codigo-reutilizable): Con piezas que ya existen, ya están probadas y ya conozco.
+- [¿Qué es lo que más te piden las empresas?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#que-te-piden): Que sus sistemas se hablen y que alguien conteste cuando algo se rompe.
+- [¿La IA nos va a reemplazar?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#nos-va-a-reemplazar): A quien solo traduce instrucciones a código, en buena parte ya. A quien resuelve problemas, no.
+- [¿Cómo usas la IA para programar?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#como-la-uso): Como a alguien muy rápido que acaba de llegar: le doy contexto, límites y reviso lo que entrega.
+- [¿Cuántas skills hay que instalar?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#skills): Pocas. La habilidad tiene que estar en ti.
+- [¿Cómo sé si dependo demasiado de la IA?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#depender): Explica en voz alta lo último que entregaste. Si no puedes, ya sabes.
