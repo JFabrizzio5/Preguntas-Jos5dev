@@ -6,6 +6,10 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 **Página web:** [jfabrizzio5.github.io/Preguntas-Jos5dev](https://jfabrizzio5.github.io/Preguntas-Jos5dev/) · **Contacto:** [cometax@cometax.click](mailto:cometax@cometax.click) ·
 [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
 
+## La entrevista
+
+1. [Háblame de ti](entrevista/hablame-de-ti.md)
+
 ## Mi historia: cómo me titulé a los 19
 
 - [¿Cómo te titulaste a los 19?](titularme/a-los-19.md)
