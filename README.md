@@ -1,5 +1,7 @@
 # Entrevista a Joseph Fabrizzio Hernández · Jos5dev
 
+<a href="https://jfabrizzio5.github.io/Preguntas-Jos5dev/"><img src="docs/img/entrevista.svg" width="100%" alt="¿Me quieres contratar? Primero conóceme."></a>
+
 Lo que me preguntaría alguien que está por contratarme, contestado de una vez. Soy líder técnico y cofundador de
 [CometaX](https://cometax.click), en Ciudad de México.
 
