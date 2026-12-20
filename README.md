@@ -1,14 +1,12 @@
-# Preguntas a Jos5dev
+# Entrevista a Joseph Fabrizzio Hernández · Jos5dev
 
-Lo que más me preguntan sobre programación, titularse por experiencia, contratar gente y hacer negocio con software. Contestado como lo
-platico en mis videos: corto y sin rodeos.
-
-Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com/@jos5dev)), líder técnico y cofundador de
+Lo que me preguntaría alguien que está por contratarme, contestado de una vez. Soy líder técnico y cofundador de
 [CometaX](https://cometax.click), en Ciudad de México.
 
-**Léelo como página web:** [jfabrizzio5.github.io/Preguntas-Jos5dev](https://jfabrizzio5.github.io/Preguntas-Jos5dev/)
+**Página web:** [jfabrizzio5.github.io/Preguntas-Jos5dev](https://jfabrizzio5.github.io/Preguntas-Jos5dev/) · **Contacto:** [cometax@cometax.click](mailto:cometax@cometax.click) ·
+[LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
 
-## Cómo me titulé a los 19
+## Mi historia: cómo me titulé a los 19
 
 - [¿Cómo te titulaste a los 19?](titularme/a-los-19.md)
 - [¿No te dio miedo dejar la universidad?](titularme/dejar-la-universidad.md)
@@ -18,7 +16,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿De algo sirve el título si ya trabajas?](titularme/sirve-el-titulo.md)
 - [¿Recomiendas salirse de la universidad?](titularme/recomiendas-dejarla.md)
 
-## Cómo empecé
+## Mi historia: cómo empecé
 
 - [¿A qué edad empezaste a programar?](empezar/a-que-edad.md)
 - [¿Qué te dejó la robótica?](empezar/robotica.md)
@@ -28,17 +26,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [Si empezaras hoy desde cero, ¿qué harías?](empezar/si-empezara-hoy.md)
 - [¿Necesito matemáticas para programar?](empezar/matematicas.md)
 
-## Conseguir trabajo y que te contraten
-
-- [¿Qué es lo que un junior casi nunca sabe?](trabajo/que-no-saben.md)
-- [¿Qué preguntas en una entrevista?](trabajo/en-la-entrevista.md)
-- [¿Cómo pido un aumento?](trabajo/pedir-aumento.md)
-- [¿Qué aprendo si quiero ganar más?](trabajo/que-aprender-para-ganar.md)
-- [¿Qué cursos gratis valen la pena?](trabajo/cursos-gratis.md)
-- [¿Has tenido síndrome del impostor?](trabajo/sindrome-del-impostor.md)
-- [¿Go o Rust?](trabajo/go-o-rust.md)
-
-## Contratar programadores
+## Cómo armo equipos
 
 - [¿Cómo filtraste 3,000 solicitudes?](contratar/3000-solicitudes.md)
 - [¿Contratas gente sin título?](contratar/titulo-o-experiencia.md)
@@ -46,15 +34,15 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿De verdad los juniors saben menos cada año?](contratar/juniors-peores.md)
 - [¿Qué es el «bus factor» y por qué me importa?](contratar/bus-factor.md)
 
-## Ingeniería
+## Criterio técnico
 
-- [¿Cuál ha sido tu proyecto más difícil?](ingenieria/proyecto-mas-dificil.md)
 - [¿Cuál es la pregunta que más haces?](ingenieria/que-pasa-si-falla.md)
 - [¿Cómo diseñas un sistema?](ingenieria/ley-de-murphy.md)
 - [¿Qué arquitecturas debería conocer?](ingenieria/arquitecturas.md)
 - [¿Cuándo uso caché?](ingenieria/cache.md)
 - [¿Reescribo mi sistema desde cero?](ingenieria/reescribir.md)
 - [¿Por qué hiciste tu propio framework?](ingenieria/jfastframework.md)
+- [¿Cuál ha sido tu proyecto más difícil?](ingenieria/proyecto-mas-dificil.md)
 - [¿Cómo haces las animaciones 3D? ¿Es Blender?](ingenieria/como-hago-los-3d.md)
 - [¿Qué hizo que tus animaciones 3D mejoraran tanto?](ingenieria/por-que-se-ve-real.md)
 
@@ -74,6 +62,16 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cuántas skills hay que instalar?](ia/skills.md)
 - [¿Cómo sé si dependo demasiado de la IA?](ia/depender.md)
 
+## Si vas empezando
+
+- [¿Qué es lo que un junior casi nunca sabe?](trabajo/que-no-saben.md)
+- [¿Qué preguntas en una entrevista?](trabajo/en-la-entrevista.md)
+- [¿Cómo pido un aumento?](trabajo/pedir-aumento.md)
+- [¿Qué aprendo si quiero ganar más?](trabajo/que-aprender-para-ganar.md)
+- [¿Qué cursos gratis valen la pena?](trabajo/cursos-gratis.md)
+- [¿Has tenido síndrome del impostor?](trabajo/sindrome-del-impostor.md)
+- [¿Go o Rust?](trabajo/go-o-rust.md)
+
 ## Skills para cualquiera
 
 Instrucciones para [Claude Code](https://claude.com/claude-code) y otros asistentes. No tienen nada mío: sirven para tu negocio o tu equipo.
@@ -91,7 +89,7 @@ Instrucciones para [Claude Code](https://claude.com/claude-code) y otros asisten
 
 Para usar una, copia su carpeta a `~/.claude/skills/`. En otro asistente, pega el contenido de `SKILL.md` al inicio de la conversación.
 
-## Haz tu pregunta
+## ¿Te faltó algo por preguntar?
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
 [TikTok](https://www.tiktok.com/@jos5dev) o [Instagram](https://www.instagram.com/jos5dev/). Si le sirve a más gente, la contesto aquí.
