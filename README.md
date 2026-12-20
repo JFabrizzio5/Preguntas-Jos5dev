@@ -1,0 +1,14 @@
+# Preguntas a Jos5dev
+
+Lo que más me preguntan sobre programación, titularse por experiencia, contratar gente y hacer negocio con software. Contestado como lo
+platico en mis videos: corto y sin rodeos.
+
+Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com/@jos5dev)), líder técnico y cofundador de
+[CometaX](https://cometax.click), en Ciudad de México.
+
+## Haz tu pregunta
+
+[Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
+[TikTok](https://www.tiktok.com/@jos5dev) o [Instagram](https://www.instagram.com/jos5dev/). Si le sirve a más gente, la contesto aquí.
+
+Son mi experiencia y mi opinión, no asesoría legal ni laboral. Lo que depende de reglas oficiales lleva su enlace.
