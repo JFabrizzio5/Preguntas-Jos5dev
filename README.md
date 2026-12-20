@@ -69,6 +69,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 
 - [¿La IA nos va a reemplazar?](ia/nos-va-a-reemplazar.md)
 - [¿Cómo usas la IA para programar?](ia/como-la-uso.md)
+- [¿Cuántas skills hay que instalar?](ia/skills.md)
 
 ## Haz tu pregunta
 
