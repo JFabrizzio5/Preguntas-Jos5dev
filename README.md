@@ -9,6 +9,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 ## La entrevista
 
 1. [Háblame de ti](entrevista/hablame-de-ti.md)
+2. [¿Por qué debería contratarte?](entrevista/por-que-contratarte.md)
 
 ## Mi historia: cómo me titulé a los 19
 
