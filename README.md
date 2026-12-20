@@ -32,6 +32,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Qué preguntas en una entrevista?](trabajo/en-la-entrevista.md)
 - [¿Cómo pido un aumento?](trabajo/pedir-aumento.md)
 - [¿Qué aprendo si quiero ganar más?](trabajo/que-aprender-para-ganar.md)
+- [¿Qué cursos gratis valen la pena?](trabajo/cursos-gratis.md)
 
 ## Haz tu pregunta
 
