@@ -1,9 +1,35 @@
-# Preguntas a Jos5dev
+# Entrevista a Joseph Fabrizzio Hernández (Jos5dev)
 
-> Joseph Fabrizzio Hernández (Jos5dev), líder técnico y cofundador de CometaX, contesta cómo se tituló a los 19, cómo conseguir trabajo de programador, contratar y vender software.
+> Joseph Fabrizzio Hernández (Jos5dev), líder técnico y cofundador de CometaX, contesta lo que preguntaría quien lo quiere contratar: proyectos, errores, liderazgo, arquitectura y cómo trabaja.
 
 Autor: Joseph Fabrizzio Hernández González (Jos5dev). Sitio: https://www.jos5dev.com. Empresa: https://cometax.click
 
+- [Háblame de ti](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#hablame-de-ti): Soy líder técnico y cofundador de CometaX. Construyo sistemas para empresas y rescato los que ya fallan.
+- [¿Por qué debería contratarte?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#por-que-contratarte): Porque resuelvo el problema completo: entiendo el negocio, diseño, construyo y dejo a alguien más listo para seguir.
+- [¿En qué puesto rindes más?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#que-puesto): Como líder técnico o arquitecto que también programa, cerca de quien decide.
+- [¿Cuál es el proyecto más importante que has dirigido?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#proyecto-mas-importante): Migrar una plataforma fiscal en operación, de un solo bloque a una arquitectura multiempresa.
+- [Cuéntame de un problema técnico muy difícil](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#reto-tecnico): Migrar el sistema de una aseguradora sin código fuente, con el servidor fallando.
+- [Dame un ejemplo de una mejora de rendimiento](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#mejora-de-rendimiento): Importar facturas bajó de unos 7 minutos a segundos, sin cambiar de servidor.
+- [Explícame una decisión de arquitectura que hayas tomado](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#decision-de-arquitectura): Una base de datos por empresa en lugar de una compartida para todas.
+- [¿Has integrado sistemas que no se hablan?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#integraciones): Sí. Conecté un programa contable de escritorio con la nube sin abrir ningún puerto del cliente.
+- [¿Cómo aseguras la calidad de lo que entregas?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#calidad): Con pruebas donde duele, revisión automática y comparación contra el sistema anterior.
+- [¿Qué haces cuando algo se cae en producción?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#produccion): Primero que el cliente pueda trabajar, luego la causa y al final que no se repita en silencio.
+- [¿Cómo manejas la seguridad?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#seguridad): Desde el diseño: quién entra, qué ve, dónde quedan las llaves y cómo se recupera todo.
+- [¿Cómo lideras a un equipo?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#como-lideras): Con expectativas claras, trabajo bien delimitado y explicando el porqué.
+- [Cuéntame de un error tuyo](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#un-error): Delegué sin delimitar. Me regresaron trabajo que no era lo que necesitaba, y la culpa fue mía.
+- [¿Cómo le dices que no a un cliente o a tu jefe?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#decir-que-no): Con la razón, el costo y otra opción.
+- [¿Cómo empiezas un proyecto nuevo?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#como-empiezas): Preguntando por el negocio. El código llega después.
+- [¿Qué tecnologías dominas?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#tecnologias): Python y PHP son mi casa. También he entregado en .NET, TypeScript, Java, Vue y Angular.
+- [¿Qué haces si no conoces la tecnología que usamos?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#tecnologia-nueva): La aprendo sobre un problema real. Ya lo hice varias veces.
+- [¿No eres muy joven para liderar?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#eres-muy-joven): Es una pregunta justa. Mira lo que he entregado y habla con quien ha trabajado conmigo.
+- [¿Qué pasa con mi empresa si te vas?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#si-te-vas): Nada grave, si hice bien mi trabajo. El código, los accesos y los documentos son tuyos desde el primer día.
+- [¿Cuándo no debería contratarte?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#cuando-no-contratarme): Si quieres la siguiente red social en un día, o a alguien que diga que sí a todo.
+- [¿Puedes explicarle algo técnico a dirección?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#hablar-con-direccion): Sí. Es buena parte de mi trabajo, y también de mis videos.
+- [¿Usas IA en tu trabajo?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#ia-en-el-trabajo): Todos los días, con límites claros. También la he puesto en producción para clientes.
+- [¿Dónde puedo ver tu código?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#codigo-para-ver): En JFastFramework. Lo de mis clientes es privado, pero te puedo explicar las decisiones.
+- [¿Cómo compruebo tu experiencia?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#comprobar-experiencia): Con enlaces que no dependen de mi palabra.
+- [¿Te contrato a ti o a CometaX?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#tu-o-cometax): A mí si necesitas a alguien dentro de tu equipo. A CometaX si necesitas que te entreguen un sistema y lo cuiden.
+- [¿Cómo te contacto?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#como-contactarte): Escríbeme a cometax@cometax.click o por LinkedIn, con el problema en tres líneas.
 - [¿Cómo te titulaste a los 19?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#a-los-19): Por experiencia profesional, con un examen del Ceneval y un trabajo que defendí frente a sinodales.
 - [¿No te dio miedo dejar la universidad?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#dejar-la-universidad): Sí. Ya no podía pedir baja temporal, así que reprobar el semestre era parte del trato.
 - [¿Qué tan difícil es el examen?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#el-examen): Salí fundido. Lo que casi me tumba fue una sección completa de normas ISO.
@@ -30,7 +56,6 @@ Autor: Joseph Fabrizzio Hernández González (Jos5dev). Sitio: https://www.jos5d
 - [Mi proyecto va tarde. ¿Contrato más gente?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#mas-gente): Casi nunca. Diez hornos no hornean más rápido el mismo pastel.
 - [¿De verdad los juniors saben menos cada año?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#juniors-peores): Eso he visto en mis entrevistas. No creo que sean menos capaces: se saltan la parte que duele.
 - [¿Qué es el «bus factor» y por qué me importa?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#bus-factor): Cuántas personas tienen que faltar para que tu proyecto se detenga. Si es una, estás en riesgo.
-- [¿Cuál ha sido tu proyecto más difícil?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#proyecto-mas-dificil): Rescatar el sistema de pólizas de un negocio de seguros. Quien lo hizo había fallecido.
 - [¿Cuál es la pregunta que más haces?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#que-pasa-si-falla): «¿Y qué pasa si falla?»
 - [¿Cómo diseñas un sistema?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#ley-de-murphy): Como una nave: cada parte supone que la de junto va a fallar.
 - [¿Qué arquitecturas debería conocer?](https://jfabrizzio5.github.io/Preguntas-Jos5dev/#arquitecturas): Multiempresa y basada en eventos. Con esas dos entiendes casi todo lo que usas a diario.
