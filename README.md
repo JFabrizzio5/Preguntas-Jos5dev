@@ -49,6 +49,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cuál ha sido tu proyecto más difícil?](ingenieria/proyecto-mas-dificil.md)
 - [¿Cuál es la pregunta que más haces?](ingenieria/que-pasa-si-falla.md)
 - [¿Cómo diseñas un sistema?](ingenieria/ley-de-murphy.md)
+- [¿Qué arquitecturas debería conocer?](ingenieria/arquitecturas.md)
 
 ## Haz tu pregunta
 
