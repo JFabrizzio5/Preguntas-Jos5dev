@@ -21,5 +21,6 @@ Mexico City. [Léelo en español](../README.md).
 16. [What technologies do you know best?](tecnologias.md)
 17. [What if you do not know the technology we use?](tecnologia-nueva.md)
 18. [Are you not too young to lead?](eres-muy-joven.md)
+19. [What happens to my company if you leave?](si-te-vas.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
