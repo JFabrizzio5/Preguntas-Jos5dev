@@ -29,6 +29,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 ## Conseguir trabajo y que te contraten
 
 - [¿Qué es lo que un junior casi nunca sabe?](trabajo/que-no-saben.md)
+- [¿Qué preguntas en una entrevista?](trabajo/en-la-entrevista.md)
 
 ## Haz tu pregunta
 
