@@ -12,6 +12,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿No te dio miedo dejar la universidad?](titularme/dejar-la-universidad.md)
 - [¿Qué tan difícil es el examen?](titularme/el-examen.md)
 - [¿Cómo fue ser el más joven del salón?](titularme/el-mas-joven.md)
+- [¿Cómo me preparo si quiero hacer lo mismo?](titularme/como-prepararse.md)
 
 ## Haz tu pregunta
 
