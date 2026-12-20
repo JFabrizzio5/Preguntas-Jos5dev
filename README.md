@@ -30,6 +30,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 20. [¿Cuándo no debería contratarte?](entrevista/cuando-no-contratarme.md)
 21. [¿Puedes explicarle algo técnico a dirección?](entrevista/hablar-con-direccion.md)
 22. [¿Usas IA en tu trabajo?](entrevista/ia-en-el-trabajo.md)
+23. [¿Dónde puedo ver tu código?](entrevista/codigo-para-ver.md)
 
 ## Mi historia: cómo me titulé a los 19
 
