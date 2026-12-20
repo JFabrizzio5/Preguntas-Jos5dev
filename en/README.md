@@ -14,5 +14,6 @@ Mexico City. [Léelo en español](../README.md).
 9. [How do you ensure the quality of what you ship?](calidad.md)
 10. [What do you do when production goes down?](produccion.md)
 11. [How do you handle security?](seguridad.md)
+12. [How do you lead a team?](como-lideras.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
