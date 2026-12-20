@@ -1,0 +1,12 @@
+name: Haz tu pregunta
+description: Sobre programación, trabajo, titulación, contratación o negocio
+title: "¿"
+labels: [pregunta]
+body:
+  - type: textarea
+    id: pregunta
+    attributes:
+      label: Tu pregunta
+      description: Cuenta en qué punto estás. No pongas contraseñas ni datos de tu empresa, esto es público.
+    validations:
+      required: true
