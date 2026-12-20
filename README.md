@@ -26,6 +26,10 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [Si empezaras hoy desde cero, ¿qué harías?](empezar/si-empezara-hoy.md)
 - [¿Necesito matemáticas para programar?](empezar/matematicas.md)
 
+## Conseguir trabajo y que te contraten
+
+- [¿Qué es lo que un junior casi nunca sabe?](trabajo/que-no-saben.md)
+
 ## Haz tu pregunta
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
