@@ -22,6 +22,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 12. [¿Cómo lideras a un equipo?](entrevista/como-lideras.md)
 13. [Cuéntame de un error tuyo](entrevista/un-error.md)
 14. [¿Cómo le dices que no a un cliente o a tu jefe?](entrevista/decir-que-no.md)
+15. [¿Cómo empiezas un proyecto nuevo?](entrevista/como-empiezas.md)
 
 ## Mi historia: cómo me titulé a los 19
 
