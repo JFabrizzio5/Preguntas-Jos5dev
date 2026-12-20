@@ -17,5 +17,6 @@ Mexico City. [Léelo en español](../README.md).
 12. [How do you lead a team?](como-lideras.md)
 13. [Tell me about a mistake you made](un-error.md)
 14. [How do you say no to a client or a boss?](decir-que-no.md)
+15. [How do you start a new project?](como-empiezas.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
