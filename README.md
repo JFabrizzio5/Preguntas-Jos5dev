@@ -6,6 +6,8 @@ platico en mis videos: corto y sin rodeos.
 Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com/@jos5dev)), líder técnico y cofundador de
 [CometaX](https://cometax.click), en Ciudad de México.
 
+**Léelo como página web:** [jfabrizzio5.github.io/Preguntas-Jos5dev](https://jfabrizzio5.github.io/Preguntas-Jos5dev/)
+
 ## Cómo me titulé a los 19
 
 - [¿Cómo te titulaste a los 19?](titularme/a-los-19.md)
