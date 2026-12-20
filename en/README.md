@@ -5,5 +5,6 @@ Mexico City. [Léelo en español](../README.md).
 
 1. [Tell me about yourself](hablame-de-ti.md)
 2. [Why should I hire you?](por-que-contratarte.md)
+3. [What role do you perform best in?](que-puesto.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
