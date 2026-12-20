@@ -37,17 +37,11 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 25. [¿Te contrato a ti o a CometaX?](entrevista/tu-o-cometax.md)
 26. [¿Cómo te contacto?](entrevista/como-contactarte.md)
 
-## Mi historia: cómo me titulé a los 19
+## Conóceme
 
-- [¿Cómo te titulaste a los 19?](titularme/a-los-19.md)
-- [¿No te dio miedo dejar la universidad?](titularme/dejar-la-universidad.md)
-- [¿Qué tan difícil es el examen?](titularme/el-examen.md)
-- [¿Cómo fue ser el más joven del salón?](titularme/el-mas-joven.md)
-- [¿Cómo me preparo si quiero hacer lo mismo?](titularme/como-prepararse.md)
-- [¿De algo sirve el título si ya trabajas?](titularme/sirve-el-titulo.md)
-- [¿Recomiendas salirse de la universidad?](titularme/recomiendas-dejarla.md)
+- [¿Eres un genio?](conoceme/eres-un-genio.md)
 
-## Mi historia: cómo empecé
+## Conóceme: cómo empecé
 
 - [¿A qué edad empezaste a programar?](empezar/a-que-edad.md)
 - [¿Qué te dejó la robótica?](empezar/robotica.md)
@@ -56,6 +50,16 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 - [¿Con qué lenguaje empezaste en serio?](empezar/por-que-php.md)
 - [Si empezaras hoy desde cero, ¿qué harías?](empezar/si-empezara-hoy.md)
 - [¿Necesito matemáticas para programar?](empezar/matematicas.md)
+
+## Conóceme: cómo me titulé a los 19
+
+- [¿Cómo te titulaste a los 19?](titularme/a-los-19.md)
+- [¿No te dio miedo dejar la universidad?](titularme/dejar-la-universidad.md)
+- [¿Qué tan difícil es el examen?](titularme/el-examen.md)
+- [¿Cómo fue ser el más joven del salón?](titularme/el-mas-joven.md)
+- [¿Cómo me preparo si quiero hacer lo mismo?](titularme/como-prepararse.md)
+- [¿De algo sirve el título si ya trabajas?](titularme/sirve-el-titulo.md)
+- [¿Recomiendas salirse de la universidad?](titularme/recomiendas-dejarla.md)
 
 ## Cómo armo equipos
 
