@@ -43,6 +43,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 - [¿Qué le dirías a tu yo de 15 años?](conoceme/que-le-dirias-a-tu-yo.md)
 - [¿Por qué haces videos?](conoceme/por-que-haces-videos.md)
 - [¿Qué te molesta de tu profesión?](conoceme/que-te-molesta.md)
+- [¿Qué parte de tu trabajo disfrutas más?](conoceme/que-te-hace-feliz.md)
 
 ## Conóceme: cómo empecé
 
