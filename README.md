@@ -62,6 +62,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo encuentro una idea de SaaS que venda?](negocio/saas-que-vende.md)
 - [¿Cómo pasaste de freelance a tener empresa?](negocio/de-freelance-a-empresa.md)
 - [¿Cómo vendes software si eres técnico?](negocio/como-vendes.md)
+- [¿Cómo entregas tan rápido?](negocio/codigo-reutilizable.md)
 
 ## Haz tu pregunta
 
