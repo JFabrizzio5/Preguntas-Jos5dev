@@ -12,5 +12,6 @@ Mexico City. [Léelo en español](../README.md).
 7. [Walk me through an architecture decision you made](decision-de-arquitectura.md)
 8. [Have you integrated systems that do not talk to each other?](integraciones.md)
 9. [How do you ensure the quality of what you ship?](calidad.md)
+10. [What do you do when production goes down?](produccion.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
