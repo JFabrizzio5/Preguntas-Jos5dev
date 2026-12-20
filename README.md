@@ -50,6 +50,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cuál es la pregunta que más haces?](ingenieria/que-pasa-si-falla.md)
 - [¿Cómo diseñas un sistema?](ingenieria/ley-de-murphy.md)
 - [¿Qué arquitecturas debería conocer?](ingenieria/arquitecturas.md)
+- [¿Cuándo uso caché?](ingenieria/cache.md)
 
 ## Haz tu pregunta
 
