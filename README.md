@@ -79,6 +79,7 @@ Instrucciones para [Claude Code](https://claude.com/claude-code) y otros asisten
 | Skill | Para qué |
 |---|---|
 | [`revisar-proveedor-de-software`](skills/revisar-proveedor-de-software/SKILL.md) | Revisar a un proveedor de software |
+| [`bus-factor`](skills/bus-factor/SKILL.md) | Bus factor: quién no puede faltar |
 
 Para usar una, copia su carpeta a `~/.claude/skills/`. En otro asistente, pega el contenido de `SKILL.md` al inicio de la conversación.
 
