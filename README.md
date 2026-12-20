@@ -44,6 +44,10 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿De verdad los juniors saben menos cada año?](contratar/juniors-peores.md)
 - [¿Qué es el «bus factor» y por qué me importa?](contratar/bus-factor.md)
 
+## Ingeniería
+
+- [¿Cuál ha sido tu proyecto más difícil?](ingenieria/proyecto-mas-dificil.md)
+
 ## Haz tu pregunta
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
