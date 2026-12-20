@@ -13,6 +13,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Qué tan difícil es el examen?](titularme/el-examen.md)
 - [¿Cómo fue ser el más joven del salón?](titularme/el-mas-joven.md)
 - [¿Cómo me preparo si quiero hacer lo mismo?](titularme/como-prepararse.md)
+- [¿De algo sirve el título si ya trabajas?](titularme/sirve-el-titulo.md)
 
 ## Haz tu pregunta
 
