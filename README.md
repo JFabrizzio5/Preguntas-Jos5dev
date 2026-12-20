@@ -19,6 +19,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 9. [¿Cómo aseguras la calidad de lo que entregas?](entrevista/calidad.md)
 10. [¿Qué haces cuando algo se cae en producción?](entrevista/produccion.md)
 11. [¿Cómo manejas la seguridad?](entrevista/seguridad.md)
+12. [¿Cómo lideras a un equipo?](entrevista/como-lideras.md)
 
 ## Mi historia: cómo me titulé a los 19
 
