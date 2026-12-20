@@ -51,6 +51,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo diseñas un sistema?](ingenieria/ley-de-murphy.md)
 - [¿Qué arquitecturas debería conocer?](ingenieria/arquitecturas.md)
 - [¿Cuándo uso caché?](ingenieria/cache.md)
+- [¿Reescribo mi sistema desde cero?](ingenieria/reescribir.md)
 
 ## Haz tu pregunta
 
