@@ -36,6 +36,10 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Has tenido síndrome del impostor?](trabajo/sindrome-del-impostor.md)
 - [¿Go o Rust?](trabajo/go-o-rust.md)
 
+## Contratar programadores
+
+- [¿Cómo filtraste 3,000 solicitudes?](contratar/3000-solicitudes.md)
+
 ## Haz tu pregunta
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
