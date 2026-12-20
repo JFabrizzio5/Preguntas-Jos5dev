@@ -16,6 +16,10 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿De algo sirve el título si ya trabajas?](titularme/sirve-el-titulo.md)
 - [¿Recomiendas salirse de la universidad?](titularme/recomiendas-dejarla.md)
 
+## Cómo empecé
+
+- [¿A qué edad empezaste a programar?](empezar/a-que-edad.md)
+
 ## Haz tu pregunta
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
