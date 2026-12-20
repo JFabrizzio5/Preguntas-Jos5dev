@@ -82,6 +82,7 @@ Instrucciones para [Claude Code](https://claude.com/claude-code) y otros asisten
 | [`bus-factor`](skills/bus-factor/SKILL.md) | Bus factor: quién no puede faltar |
 | [`simulacro-de-fallas`](skills/simulacro-de-fallas/SKILL.md) | Simulacro de fallas |
 | [`entrevistar-programadores`](skills/entrevistar-programadores/SKILL.md) | Entrevistar programadores |
+| [`pedir-aumento`](skills/pedir-aumento/SKILL.md) | Pedir un aumento |
 
 Para usar una, copia su carpeta a `~/.claude/skills/`. En otro asistente, pega el contenido de `SKILL.md` al inicio de la conversación.
 
