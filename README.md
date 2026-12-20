@@ -24,6 +24,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 14. [¿Cómo le dices que no a un cliente o a tu jefe?](entrevista/decir-que-no.md)
 15. [¿Cómo empiezas un proyecto nuevo?](entrevista/como-empiezas.md)
 16. [¿Qué tecnologías dominas?](entrevista/tecnologias.md)
+17. [¿Qué haces si no conoces la tecnología que usamos?](entrevista/tecnologia-nueva.md)
 
 ## Mi historia: cómo me titulé a los 19
 
