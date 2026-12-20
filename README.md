@@ -53,6 +53,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cuándo uso caché?](ingenieria/cache.md)
 - [¿Reescribo mi sistema desde cero?](ingenieria/reescribir.md)
 - [¿Por qué hiciste tu propio framework?](ingenieria/jfastframework.md)
+- [¿Cómo haces las animaciones 3D? ¿Es Blender?](ingenieria/como-hago-los-3d.md)
 
 ## Haz tu pregunta
 
