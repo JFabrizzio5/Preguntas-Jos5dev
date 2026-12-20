@@ -16,6 +16,7 @@ Lo que me preguntaría alguien que está por contratarme, contestado de una vez.
 6. [Dame un ejemplo de una mejora de rendimiento](entrevista/mejora-de-rendimiento.md)
 7. [Explícame una decisión de arquitectura que hayas tomado](entrevista/decision-de-arquitectura.md)
 8. [¿Has integrado sistemas que no se hablan?](entrevista/integraciones.md)
+9. [¿Cómo aseguras la calidad de lo que entregas?](entrevista/calidad.md)
 
 ## Mi historia: cómo me titulé a los 19
 
