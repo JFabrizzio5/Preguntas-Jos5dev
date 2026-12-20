@@ -9,6 +9,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 ## Cómo me titulé a los 19
 
 - [¿Cómo te titulaste a los 19?](titularme/a-los-19.md)
+- [¿No te dio miedo dejar la universidad?](titularme/dejar-la-universidad.md)
 
 ## Haz tu pregunta
 
