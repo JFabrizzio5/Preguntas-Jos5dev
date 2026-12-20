@@ -72,6 +72,16 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cuántas skills hay que instalar?](ia/skills.md)
 - [¿Cómo sé si dependo demasiado de la IA?](ia/depender.md)
 
+## Skills para cualquiera
+
+Instrucciones para [Claude Code](https://claude.com/claude-code) y otros asistentes. No tienen nada mío: sirven para tu negocio o tu equipo.
+
+| Skill | Para qué |
+|---|---|
+| [`revisar-proveedor-de-software`](skills/revisar-proveedor-de-software/SKILL.md) | Revisar a un proveedor de software |
+
+Para usar una, copia su carpeta a `~/.claude/skills/`. En otro asistente, pega el contenido de `SKILL.md` al inicio de la conversación.
+
 ## Haz tu pregunta
 
 [Abre un issue](https://github.com/JFabrizzio5/Preguntas-Jos5dev/issues/new/choose) o déjala en los comentarios de
