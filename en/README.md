@@ -24,5 +24,6 @@ Mexico City. [Léelo en español](../README.md).
 19. [What happens to my company if you leave?](si-te-vas.md)
 20. [When should I not hire you?](cuando-no-contratarme.md)
 21. [Can you explain technical topics to management?](hablar-con-direccion.md)
+22. [Do you use AI in your work?](ia-en-el-trabajo.md)
 
 Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
