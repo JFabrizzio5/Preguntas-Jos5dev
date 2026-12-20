@@ -42,6 +42,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Contratas gente sin título?](contratar/titulo-o-experiencia.md)
 - [Mi proyecto va tarde. ¿Contrato más gente?](contratar/mas-gente.md)
 - [¿De verdad los juniors saben menos cada año?](contratar/juniors-peores.md)
+- [¿Qué es el «bus factor» y por qué me importa?](contratar/bus-factor.md)
 
 ## Haz tu pregunta
 
