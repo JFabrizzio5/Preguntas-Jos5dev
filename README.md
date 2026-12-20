@@ -10,6 +10,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 
 - [¿Cómo te titulaste a los 19?](titularme/a-los-19.md)
 - [¿No te dio miedo dejar la universidad?](titularme/dejar-la-universidad.md)
+- [¿Qué tan difícil es el examen?](titularme/el-examen.md)
 
 ## Haz tu pregunta
 
