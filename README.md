@@ -33,6 +33,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Cómo pido un aumento?](trabajo/pedir-aumento.md)
 - [¿Qué aprendo si quiero ganar más?](trabajo/que-aprender-para-ganar.md)
 - [¿Qué cursos gratis valen la pena?](trabajo/cursos-gratis.md)
+- [¿Has tenido síndrome del impostor?](trabajo/sindrome-del-impostor.md)
 
 ## Haz tu pregunta
 
