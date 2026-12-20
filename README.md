@@ -22,6 +22,7 @@ Soy **Joseph Fabrizzio Hernández González** ([@jos5dev](https://www.tiktok.com
 - [¿Qué te dejó la robótica?](empezar/robotica.md)
 - [¿Cómo conseguiste tus primeros clientes?](empezar/primeros-clientes.md)
 - [¿Cuánto cobrabas al principio?](empezar/cuanto-cobrabas.md)
+- [¿Con qué lenguaje empezaste en serio?](empezar/por-que-php.md)
 
 ## Haz tu pregunta
 
