@@ -1,0 +1,8 @@
+# Interview with Joseph Fabrizzio Hernández · Jos5dev
+
+What someone about to hire me would ask, answered up front. I am a tech lead and co-founder of [CometaX](https://cometax.click), based in
+Mexico City. [Léelo en español](../README.md).
+
+1. [Tell me about yourself](hablame-de-ti.md)
+
+Contact: [cometax@cometax.click](mailto:cometax@cometax.click) · [LinkedIn](https://www.linkedin.com/in/joseph-fabrizzio-hernandez-gonzalez-045b91270/)
