@@ -123,6 +123,7 @@ Instrucciones para [Claude Code](https://claude.com/claude-code) y otros asisten
 | [`simulacro-de-fallas`](skills/simulacro-de-fallas/SKILL.md) | Simulacro de fallas |
 | [`entrevistar-programadores`](skills/entrevistar-programadores/SKILL.md) | Entrevistar programadores |
 | [`entrevista-de-system-design`](skills/entrevista-de-system-design/SKILL.md) | Practicar una entrevista de system design |
+| [`pantallas-de-carga`](skills/pantallas-de-carga/SKILL.md) | Cambiar spinners por lo que toca: skeleton, barra o nada |
 | [`pedir-aumento`](skills/pedir-aumento/SKILL.md) | Pedir un aumento |
 | [`validar-idea-saas`](skills/validar-idea-saas/SKILL.md) | Validar una idea de SaaS |
 | [`titularse-por-experiencia`](skills/titularse-por-experiencia/SKILL.md) | Titularse por experiencia en México |
